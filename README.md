@@ -21,19 +21,22 @@ To write a python program to implement multivariate linear regression and predic
 <br>
 
 ## Program:
-```
+
+
+<img width="1077" height="612" alt="Screenshot 2026-11-27 122449" src="https://github.com/user-attachments/assets/b5ebcdd6-5057-49bf-b889-1a0494ed101c" />
 
 
 
 
 
 
-```
 ## Output:
 
-### Insert your output
+<img width="687" height="487" alt="Screenshot 2026-11-27 122509" src="https://github.com/user-attachments/assets/dc9d0189-58e0-49e5-953e-09a914a0e46d" />
 
-<br>
+<img width="605" height="450" alt="Screenshot 2026-11-27 122523" src="https://github.com/user-attachments/assets/affa44a3-b13a-4e43-b12a-528f26b2ae70" />
+
+
 
 ## Result
 Thus the multivariate linear regression is implemented and predicted the output using python program.
